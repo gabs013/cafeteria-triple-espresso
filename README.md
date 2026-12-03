@@ -28,7 +28,7 @@ Para el desarrollo del proyecto usé las siguientes tecnologías y herramientas:
 
 ## Enlace al sitio web
 
-![Ver el sitio](https://gabs013.github.io/cafeteria-triple-espresso/)
+[Ver el sitio](https://gabs013.github.io/cafeteria-triple-espresso/)
 
 ## Autora
 
