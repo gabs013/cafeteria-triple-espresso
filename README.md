@@ -1,35 +1,33 @@
-# Triple Espresso ☕
+# Triple Espresso - Cafetería de especialidad ☕
 
-# ☕ Triple Peaks - Página Oficial  
+Bienvenidos a **Triple Peaks**, la página oficial de mi cafetería ficticia Triple Espresso, donde combino un diseño minimalista con el amor por el café artesanal en un entorno acogedor.
 
-Bienvenidos a **Triple Peaks**, la página oficial de nuestra cafetería, donde combinamos el diseño minimalista con nuestro amor por el café artesanal en un entorno acogedor.
+## Vista previa
 
----
+![Vista previa de la Cafetería triple espresso](./images/readme-cafeteria-captura.png)
 
-## 📋 **Descripción del Proyecto**  
+## Descripción del Proyecto
 
-Este proyecto fue desarrollado para representar la esencia de **Triple Peaks** en un espacio digital. Los usuarios pueden:  
-- 🍴 Conocer nuestra oferta de café artesanal y menú.  
-- 📍 Ubicar nuestras sucursales y horarios de atención.  
-- ✨ Descubrir promociones y eventos exclusivos.  
+Desarrollé este proyecto para representar la esencia de **Café Triple Espresso** en un espacio digital. Aquí los usuarios pueden:
 
-El sitio web está diseñado para ofrecer una experiencia de usuario intuitiva y atractiva.  
+- 🍴 Conocer la oferta de café artesanal y menú.
+- 📍 Ubicar la sucursal y horarios de atención.
+- ✨ Descubrir promociones y eventos exclusivos.
 
----
+Diseñé y desarrollé el sitio web para ofrecer una experiencia de usuario intuitiva y atractiva.
 
-## 🛠️ **Tecnologías y Técnicas Utilizadas**  
+## Tecnologías y Técnicas Utilizadas
 
-Para el desarrollo del proyecto se usaron las siguientes herramientas y técnicas:  
-- **HTML5**: Para la estructura semántica del sitio.  
-- **CSS3**: Para el diseño responsivo, incluyendo el uso de **Flexbox** y estilos minimalistas.   
+Para el desarrollo del proyecto usé las siguientes tecnologías y herramientas:
 
----
+- **HTML5**: Para la estructura semántica del sitio.
+- **CSS3**: Para el diseño del sitio web.
+- **Diseño Responsivo**: Para la adaptación de la interfaz en diferentes tamaños de pantallas.
+- **Flexbox**: Para la organización y alineación flexible de los elementos dentro de la interfaz.
+- **Metodología BEM**: Para mantener un código CSS modular, escalable y fácil de mantener.
 
-## 🌟 **Funciones Principales**  
+## Enlace al sitio web
 
-- 🎨 Diseño moderno y responsivo que se adapta a diferentes dispositivos.  
-- 🧭 Navegación intuitiva para explorar menús, sucursales y promociones.  
-- 💬 Formulario de contacto funcional.  
+## Autora
 
----
-
+Gabriela Arroyo
